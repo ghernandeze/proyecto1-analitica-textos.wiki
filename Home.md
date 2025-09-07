@@ -1,0 +1,17 @@
+# Proyecto 1 – Analítica de textos
+
+## Descripción
+Este proyecto hace parte del curso **ISIS-3301 – Inteligencia de Negocios**. El objetivo es construir un modelo de analítica de textos que permita clasificar opiniones ciudadanas en relación con los Objetivos de Desarrollo Sostenible (ODS) **1: Fin de la pobreza, 3: Salud y bienestar y 4: Educación de calidad**.
+
+El modelo debe entrenarse, evaluarse y posteriormente integrarse en una aplicación para su uso en tiempo real por parte de entidades como el **UNFPA**.
+
+## Integrantes
+- **David Hernández**  
+- **Guillermo Hernández**  
+- **Santiago Reyes**
+
+## Objetivo general
+Vincular de forma automática las opiniones de la ciudadanía con los ODS 1, 3 y 4, con el fin de que los resultados puedan usarse para la toma de decisiones en políticas públicas.
+
+## Secciones de la Wiki
+
