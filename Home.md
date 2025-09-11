@@ -15,3 +15,6 @@ Vincular de forma automática las opiniones de la ciudadanía con los ODS 1, 3 y
 
 ## Secciones de la Wiki
 
+<img width="1077" height="636" alt="image" src="https://github.com/user-attachments/assets/735f5186-5904-4036-890e-a758fa766f17" />
+
+
