@@ -21,7 +21,7 @@ Vincular de forma automática las opiniones de la ciudadanía con los ODS 1, 3 y
 <img width="1077" height="636" alt="image" src="https://github.com/user-attachments/assets/735f5186-5904-4036-890e-a758fa766f17" />
 
 ### - Notebook de la solución creada
-[Proyecto_1_BI.ipynb](https://github.com/user-attachments/files/22266024/Proyecto_1_BI.ipynb)
+[Proyecto_1_BI.ipynb](https://github.com/user-attachments/files/22266078/Proyecto_1_BI.ipynb)
 
 ### - Archivo de Excel con la predicción
 [Datos_de_prueba_etiquetados.xlsx](https://github.com/user-attachments/files/22266019/Datos_de_prueba_etiquetados.xlsx)
