@@ -63,4 +63,10 @@ Vincular de forma automática las opiniones de la ciudadanía con los ODS 1, 3 y
 
 https://youtu.be/rhdT-sxMZhE
 
+## Resultados
+
+En los resultados del proyecto probamos tres modelos distintos: Naïve Bayes, K-Vecinos más cercanos y Árbol de decisión. Los tres se entrenaron con los mismos datos y usando la representación Bag of Words. Al compararlos, vimos que Naïve Bayes fue el que tuvo el mejor desempeño, alcanzando un F1-macro de 0.965 y mostrando un rendimiento consistente en todas las clases.
+
+El Árbol de decisión quedó en segundo lugar, con un F1-macro de 0.900, mientras que K-Vecinos fue el más débil, con un F1-macro de 0.809, ya que tuvo problemas para clasificar bien la clase ODS 1. También observamos palabras clave asociadas a cada ODS, por ejemplo, “escuela” y “aprendizaje” en educación, “hospital” y “paciente” en salud, y “ingresos” y “familias” en pobreza. Estos resultados muestran que el modelo elegido no solo clasifica bien, sino que además da pistas claras sobre qué términos son más relevantes en cada categoría.
+
 
