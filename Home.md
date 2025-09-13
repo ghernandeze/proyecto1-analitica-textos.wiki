@@ -28,4 +28,6 @@ Vincular de forma automática las opiniones de la ciudadanía con los ODS 1, 3 y
 
 ### - Video de de explicación del proyecto y resultados
 
+https://youtu.be/rhdT-sxMZhE
+
 
