@@ -10,9 +10,8 @@ El modelo debe entrenarse, evaluarse y posteriormente integrarse en una aplicaci
 - **Guillermo Hernández**  
 - **Santiago Reyes**
 
-##Roles
+## Roles
 
-Roles y contribución de los integrantes
 David Hernández – Líder de proyecto
 
 Tareas: Definió las fechas de reuniones, organizó los pre-entregables y distribuyó tareas de manera equitativa. Se encargó de consolidar la entrega final y subirla en la plataforma.
@@ -38,7 +37,6 @@ Uso de ChatGPT: Apoyo en la redacción de las conclusiones estratégicas y la se
 ## Objetivo general
 Vincular de forma automática las opiniones de la ciudadanía con los ODS 1, 3 y 4, con el fin de que los resultados puedan usarse para la toma de decisiones en políticas públicas.
 
-## Secciones de la Wiki
 
 ## Entregables:
 
