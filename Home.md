@@ -159,6 +159,4 @@ Automatizar el flujo de analítica de textos permitiendo clasificar opiniones ci
 En esta segunda etapa logramos construir una solución completa de analítica de textos, pasando del modelo teórico a una aplicación funcional.  
 El modelo KNN con BOW mejoró significativamente su desempeño tras el reentrenamiento con datos nuevos y aumentados, alcanzando un F1-macro de **0.85** frente al **0.55** inicial. Además, la API desarrollada facilita su uso por parte de usuarios no técnicos, mostrando que es posible integrar técnicas de machine learning con herramientas web para aplicaciones prácticas de análisis social.  
 
-Como grupo identificamos que para la siguiente entrega podemos mejorar la **documentación técnica** y optimizar la **arquitectura de la API** para hacerla más escalable y modular.
-
-
+Esos resultados que señalamos relacionados a la F1-macro, eran los que nos daban inicialmente en el notebook pero debido al problema de las llaves nos tocó cambiarla. Cuando volvimos a correr el modelo, se hace la creación de datos sintéticos con gran probabilidad de que esos datos se generen de manera errónea por OpenAI. Debido a esto, al momento de usarlos para ampliar el modelo y reentrenar, bajó la calidad del mismo generando los resultados de 0.26
