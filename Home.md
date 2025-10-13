@@ -104,7 +104,7 @@ Uso de ChatGPT: Apoyo para la depuración de errores y explicación de advertenc
 ---
 
 ### **Guillermo Hernández – Ingeniero de software (frontend y resultados)**
-Tareas: Desarrolló la interfaz web (`static/index.html`) conectada a la API, implementó los formularios de predicción y reentrenamiento, y probó la comunicación con los endpoints usando JavaScript. También fue el encargado de grabar el video explicativo y presentar los resultados de la aplicación.  
+Tareas: Desarrolló la interfaz web (`static/index.html`) conectada a la API, implementó los formularios de predicción y reentrenamiento, y probó la comunicación con los endpoints usando JavaScript. También fue el encargado de grabar el video explicativo y documentar los resultados de las celdas del notebook.  
 Horas dedicadas: ~3 horas.  
 Retos enfrentados: Validar que las peticiones JSON desde el frontend fueran interpretadas correctamente por FastAPI y resolver los errores de CORS.  
 Uso de ChatGPT: Asistencia para depurar el código HTML y verificar la estructura de las peticiones JSON.  
@@ -114,9 +114,9 @@ Uso de ChatGPT: Asistencia para depurar el código HTML y verificar la estructur
 ## Distribución de puntos (100 en total)
 | Integrante | Rol principal | Puntos (%) | Justificación |
 |-------------|----------------|-------------|----------------|
-| **David Hernández** | Líder de proyecto y backend | 35 | Coordinó la ejecución general, desarrolló el backend y supervisó las pruebas. |
-| **Guillermo Hernández** | Ingeniero de datos | 35 | Realizó el reentrenamiento, aumentación de datos y evaluación de desempeño. |
-| **Santiago Reyes** | Frontend y resultados | 30 | Desarrolló la interfaz web y lideró la presentación del proyecto. |
+| **David Hernández** | Líder de proyecto y backend | 34 | Coordinó la ejecución general, desarrolló el backend y supervisó las pruebas. |
+| **Santiago reyes** | Ingeniero de datos | 33 | Realizó el reentrenamiento, aumentación de datos y evaluación de desempeño. |
+| **Guillermo Hernández** | Frontend y resultados | 33 | Desarrolló la interfaz web y documentacion del notebook. |
 
 **Total:** 100 puntos
 
