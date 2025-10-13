@@ -70,7 +70,7 @@ En los resultados del proyecto probamos tres modelos distintos: Naïve Bayes, K-
 El Árbol de decisión quedó en segundo lugar, con un F1-macro de 0.900, mientras que K-Vecinos tuvo un F1-macro mas objetivo de 0.809. También observamos palabras clave asociadas a cada ODS, por ejemplo, “escuela” y “aprendizaje” en educación, “hospital” y “paciente” en salud, y “ingresos” y “familias” en pobreza. Estos resultados muestran que el modelo elegido no solo clasifica bien, sino que además da pistas claras sobre qué términos son más relevantes en cada categoría.
 
 
-# Proyecto 1 – Analítica de textos  
+
 ## Descripción – Etapa 2
 
 En la **Etapa 2** del proyecto se buscó ir más allá del entrenamiento del modelo inicial, enfocándonos en la **automatización del proceso de analítica de textos** y la **implementación de una aplicación web interactiva**.  
