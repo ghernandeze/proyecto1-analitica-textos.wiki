@@ -70,3 +70,90 @@ En los resultados del proyecto probamos tres modelos distintos: Naïve Bayes, K-
 El Árbol de decisión quedó en segundo lugar, con un F1-macro de 0.900, mientras que K-Vecinos tuvo un F1-macro mas objetivo de 0.809. También observamos palabras clave asociadas a cada ODS, por ejemplo, “escuela” y “aprendizaje” en educación, “hospital” y “paciente” en salud, y “ingresos” y “familias” en pobreza. Estos resultados muestran que el modelo elegido no solo clasifica bien, sino que además da pistas claras sobre qué términos son más relevantes en cada categoría.
 
 
+# Proyecto 1 – Analítica de textos  
+## Descripción – Etapa 2
+
+En la **Etapa 2** del proyecto se buscó ir más allá del entrenamiento del modelo inicial, enfocándonos en la **automatización del proceso de analítica de textos** y la **implementación de una aplicación web interactiva**.  
+El objetivo principal fue crear una API funcional que permitiera **clasificar textos en tiempo real** según los Objetivos de Desarrollo Sostenible (ODS 1, 3 y 4), y ofrecer además un mecanismo de **reentrenamiento automático** para mejorar el modelo con nuevos datos ingresados por los usuarios.
+
+El proyecto se implementó en **Python** usando **FastAPI** como framework principal, y el modelo seleccionado fue **KNN (K-Vecinos más Cercanos)** con representación **Bag of Words (BOW)**. La app cuenta con dos roles de usuario:
+- **Usuario general**, que puede ingresar textos y ver su clasificación ODS.  
+- **Usuario experto**, que puede añadir ejemplos nuevos y reentrenar el modelo.
+
+
+
+---
+
+## Roles y distribución de tareas
+
+### **David Hernández – Líder de proyecto e ingeniero de software**
+Tareas: Coordinó el cronograma del equipo, las reuniones semanales y el seguimiento de entregas. Implementó la parte del backend en **FastAPI**, configuró los endpoints `/predict` y `/retrain`, y lideró las pruebas locales en el servidor Uvicorn.  
+Horas dedicadas: ~4 horas.  
+Retos enfrentados: Manejo de errores durante el reentrenamiento (conflictos de puerto y errores de stratify). Se solucionó agregando validaciones y control de excepciones en el código.  
+Algoritmo trabajado: KNN con Bag of Words.  
+Uso de ChatGPT: Para estructurar el flujo del servidor, mejorar la legibilidad del código y documentar la API.  
+
+---
+
+### **Guillermo Hernández – Ingeniero de datos**
+Tareas: Encargado del proceso de aumentación de datos sintéticos con OpenAI, balanceo de clases y reentrenamiento del modelo con los nuevos datos. Implementó la lógica de guardado y carga del modelo (`joblib`), y la persistencia del histórico (`train_history.parquet`).  
+Horas dedicadas: ~4 horas.  
+Retos enfrentados: Manejar errores de versiones entre `scikit-learn` y `joblib` que causaban modelos no entrenados. Se solucionó reentrenando el pipeline y asegurando compatibilidad de versiones.  
+Uso de ChatGPT: Apoyo para la depuración de errores y explicación de advertencias técnicas durante la evaluación del modelo.  
+
+---
+
+### **Santiago Reyes – Ingeniero de software (frontend y resultados)**
+Tareas: Desarrolló la interfaz web (`static/index.html`) conectada a la API, implementó los formularios de predicción y reentrenamiento, y probó la comunicación con los endpoints usando JavaScript. También fue el encargado de grabar el video explicativo y presentar los resultados de la aplicación.  
+Horas dedicadas: ~3 horas.  
+Retos enfrentados: Validar que las peticiones JSON desde el frontend fueran interpretadas correctamente por FastAPI y resolver los errores de CORS.  
+Uso de ChatGPT: Asistencia para depurar el código HTML y verificar la estructura de las peticiones JSON.  
+
+---
+
+## Distribución de puntos (100 en total)
+| Integrante | Rol principal | Puntos (%) | Justificación |
+|-------------|----------------|-------------|----------------|
+| **David Hernández** | Líder de proyecto y backend | 35 | Coordinó la ejecución general, desarrolló el backend y supervisó las pruebas. |
+| **Guillermo Hernández** | Ingeniero de datos | 35 | Realizó el reentrenamiento, aumentación de datos y evaluación de desempeño. |
+| **Santiago Reyes** | Frontend y resultados | 30 | Desarrolló la interfaz web y lideró la presentación del proyecto. |
+
+**Total:** 100 puntos
+
+---
+
+## Reuniones del equipo
+- **Reunión de lanzamiento:** definición de roles, planificación de entregas y estructura del notebook.  
+- **Reuniones de seguimiento:** dos encuentros virtuales para revisar avances, resolver errores del pipeline y coordinar la integración del backend.  
+- **Reunión final:** validación de la API funcional, revisión del video y consolidación de la entrega final.
+
+---
+
+## Objetivo general
+Automatizar el flujo de analítica de textos permitiendo clasificar opiniones ciudadanas en tiempo real según los ODS 1, 3 y 4, mediante una aplicación web con reentrenamiento integrado y almacenamiento de resultados.
+
+---
+
+## Entregables
+
+### - Notebook de la solución completa (Etapa 2)
+[**Proyecto_1_BI.ipynb**](link_aquí)
+
+### - Archivo de datos nuevos
+[**Datos_etapa_2.xlsx**](link_aquí)
+
+### - Video explicativo de la app y resultados
+[**Video Etapa 2**](link_aquí)
+
+### - Aplicación web (FastAPI + HTML)
+`app.py` y `static/index.html` disponibles en el repositorio.
+
+---
+
+## Conclusiones
+En esta segunda etapa logramos construir una solución completa de analítica de textos, pasando del modelo teórico a una aplicación funcional.  
+El modelo KNN con BOW mejoró significativamente su desempeño tras el reentrenamiento con datos nuevos y aumentados, alcanzando un F1-macro de **0.85** frente al **0.55** inicial. Además, la API desarrollada facilita su uso por parte de usuarios no técnicos, mostrando que es posible integrar técnicas de machine learning con herramientas web para aplicaciones prácticas de análisis social.  
+
+Como grupo identificamos que para la siguiente entrega podemos mejorar la **documentación técnica** y optimizar la **arquitectura de la API** para hacerla más escalable y modular.
+
+
