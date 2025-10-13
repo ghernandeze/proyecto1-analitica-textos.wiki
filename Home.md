@@ -95,7 +95,7 @@ Uso de ChatGPT: Para estructurar el flujo del servidor, mejorar la legibilidad d
 
 ---
 
-### **Guillermo Hernández – Ingeniero de datos**
+### ** Santiago Reyes – Ingeniero de datos**
 Tareas: Encargado del proceso de aumentación de datos sintéticos con OpenAI, balanceo de clases y reentrenamiento del modelo con los nuevos datos. Implementó la lógica de guardado y carga del modelo (`joblib`), y la persistencia del histórico (`train_history.parquet`).  
 Horas dedicadas: ~4 horas.  
 Retos enfrentados: Manejar errores de versiones entre `scikit-learn` y `joblib` que causaban modelos no entrenados. Se solucionó reentrenando el pipeline y asegurando compatibilidad de versiones.  
@@ -103,7 +103,7 @@ Uso de ChatGPT: Apoyo para la depuración de errores y explicación de advertenc
 
 ---
 
-### **Santiago Reyes – Ingeniero de software (frontend y resultados)**
+### **Guillermo Hernández – Ingeniero de software (frontend y resultados)**
 Tareas: Desarrolló la interfaz web (`static/index.html`) conectada a la API, implementó los formularios de predicción y reentrenamiento, y probó la comunicación con los endpoints usando JavaScript. También fue el encargado de grabar el video explicativo y presentar los resultados de la aplicación.  
 Horas dedicadas: ~3 horas.  
 Retos enfrentados: Validar que las peticiones JSON desde el frontend fueran interpretadas correctamente por FastAPI y resolver los errores de CORS.  
