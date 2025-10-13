@@ -137,16 +137,20 @@ Automatizar el flujo de analítica de textos permitiendo clasificar opiniones ci
 ## Entregables
 
 ### - Notebook de la solución completa (Etapa 2)
-[**Proyecto_1_BI.ipynb**](link_aquí)
+[Proyecto_1_BI.ipynb](https://github.com/user-attachments/files/22893766/Proyecto_1_BI.ipynb)
+
 
 ### - Archivo de datos nuevos
-[**Datos_etapa_2.xlsx**](link_aquí)
+[Datos_de_prueba_etiquetados.xlsx](https://github.com/user-attachments/files/22893794/Datos_de_prueba_etiquetados.xlsx)
 
 ### - Video explicativo de la app y resultados
 [**Video Etapa 2**](link_aquí)
 
+
 ### - Aplicación web (FastAPI + HTML)
-`app.py` y `static/index.html` disponibles en el repositorio.
+[app.py](https://github.com/user-attachments/files/22893796/app.py)
+[index.html](https://github.com/user-attachments/files/22893798/index.html)
+
 
 ---
 
