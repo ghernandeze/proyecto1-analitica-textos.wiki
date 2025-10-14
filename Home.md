@@ -152,6 +152,15 @@ Automatizar el flujo de analítica de textos permitiendo clasificar opiniones ci
 
 [index.html](https://github.com/user-attachments/files/22893798/index.html)
 
+---
+
+## Uso de ChatGPT en el proyecto
+En la parte técnica, ChatGPT fue clave para arreglar varios errores que aparecieron durante la implementación del modelo y la API. Por ejemplo, nos ayudó a solucionar el NotFittedError que salía porque el modelo no estaba entrenado, los conflictos entre versiones de scikit-learn y joblib, y los problemas con el parámetro stratify en el reentrenamiento. También nos explicó cómo manejar errores del servidor FastAPI y cómo evitar los bloqueos de CORS cuando conectábamos el backend con la interfaz web.
+
+Además, nos ayudó a organizar mejor el código y a documentarlo. Gracias a sus sugerencias, el archivo app.py quedó más ordenado y con comentarios claros. También nos enseñó a usar librerías como nest_asyncio y pyarrow para poder ejecutar la app dentro del notebook sin errores. Con su ayuda estructuramos las carpetas del proyecto (static/, model_store/, logs/) y el flujo completo entre el backend y el frontend.
+
+Por último, ChatGPT también nos ayudó a escribir de forma más clara las conclusiones y la parte teórica. Nos dio ideas para explicar las métricas del modelo, mejorar la redacción de los resultados y conectar el análisis técnico con la aplicación práctica del proyecto.
+
 
 ---
 
