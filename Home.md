@@ -144,7 +144,7 @@ Automatizar el flujo de analítica de textos permitiendo clasificar opiniones ci
 [Datos_de_prueba_etiquetados.xlsx](https://github.com/user-attachments/files/22893794/Datos_de_prueba_etiquetados.xlsx)
 
 ### - Video explicativo de la app y resultados
-[**Video Etapa 2**](link_aquí)
+[**Video Etapa 2**](https://youtu.be/AXduexjxYjA)
 
 
 ### - Aplicación web (FastAPI + HTML)
